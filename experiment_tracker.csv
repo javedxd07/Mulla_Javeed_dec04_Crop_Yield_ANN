@@ -1,0 +1,15 @@
+Experiment,Val RMSE,Time (s),Epochs Run
+"Baseline (32-16, ReLU, He, Adam 0.001)",1.0603,7.92,15
+Arch: 8 neurons,1.0984,7.27,15
+Arch: 64-32-16,1.032,8.03,15
+Act: Sigmoid (Glorot),1.0449,7.3,15
+Init: Zeros (Dying ReLU / Symmetry),2.6909,7.22,15
+Init: Glorot Uniform (Extension),1.0123,7.08,15
+Opt: SGD (lr=0.001),1.2363,6.4,15
+Opt: SGD (lr=0.1),0.8118,6.36,15
+Opt: Adam (lr=0.1),0.9297,7.98,15
+Scaling: Unscaled Features,3.502,7.54,15
+Batch Size: 32,0.9795,10.72,15
+Reg: L2 (0.01),1.0343,8.22,15
+Reg: Dropout (0.2),1.0574,7.86,15
+"Final Selected Model (32-16, L2, EarlyStopping)",0.8706,19.18,45
