@@ -11,7 +11,7 @@ This project builds an end-to-end, leak-free machine learning and deep learning 
 - **Scenario Analysis:** Simulated drought, extreme heat, and pest outbreak scenarios consistently reduced predicted yield and increased low-yield risk probabilities across all three models.
 
 ## 3. Repository Contents
-- `Crop_Yield_ANN.ipynb` - Complete executed notebook covering EDA, NumPy neural networks, Keras models, controlled experiments, scenario tests, and debugging.
+- `Notebook.ipynb` - Complete executed notebook covering EDA, NumPy neural networks, Keras models, controlled experiments, scenario tests, and debugging.
 - `experiment_tracker.csv` - Logged validation RMSE, runtime, and epochs across all controlled experiments.
 - `crop_preprocessor.joblib` - Fitted leak-free `ColumnTransformer` (median/mode imputers, `StandardScaler`, `OneHotEncoder`).
 - `yield_regression_model.keras` - Trained Keras regression model (`Yield_t_ha`).
@@ -20,5 +20,5 @@ This project builds an end-to-end, leak-free machine learning and deep learning 
 
 ## 4. Execution Instructions
 1. Install dependencies: `pip install numpy pandas matplotlib seaborn scikit-learn tensorflow joblib`
-2. Open and run `Crop_Yield_ANN.ipynb` sequentially from top to bottom (ensure the raw dataset path in Cell 1 matches your local directory).
+2. Open and run `Notebook.ipynb` sequentially from top to bottom (ensure the raw dataset path in Cell 1 matches your local directory).
 3. To run inference on new farm records without retraining, load `crop_preprocessor.joblib` and the `.keras` model files as shown in Section 7 of the notebook.
